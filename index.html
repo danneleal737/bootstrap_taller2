@@ -3,23 +3,101 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<link rel="stylesheet" href="/bootstrap-5.3.8-dist/css/bootstrap.min.css">
-<link rel="stylesheet" href="/bootstrap-5.3.8-dist/css/styles.css">
+<link rel="stylesheet" href="/Bootstrap/bootstrap-5.3.8-dist/css/bootstrap.min.css">
  <title>Taller 2</title>
 </head>
+<style>
+    .Encabezado{
+ background-color: lightblue;
+ text-align: center;
+ padding: 10px;
+}
+.columna1{
+    background-color: lightgreen;
+    text-align: center;
+    padding: 6px;
+}
+.columna2{
+    background-color: lightsalmon;
+    text-align: center;
+    padding: 6px;
+}
+.columna3{
+    background-color: rgb(135, 23, 135);
+    text-align: center;
+    padding: 6px;
+}
+.img{
+    width: 100%;
+    border: 5px solid white;
+}
+</style>
 <body>
     
-    <div class="container">
-      <div class="col-12 encabezado">Destinos de Viajes</div>
-   </div>
-    <div class="row mb-5"></div>
-    <div class="row col-md-4">
-         <div class="col columna1">Columna 1</div>
-         <div class="col columna2">Columna 2</div>
-         <div class="col columna3">Columna 3</div>
-        </div>
+    <div class="container Encabezado">
+    <div class="row">
+      <div class="col-12 text-white text-center">
+        <h1>Destinos de Viajes</h1>
+        <p>Descubre nuevos lugares lejos de ti, explora lo desconocido.</p>
+      </div>
     </div>
+  </div>
+
+
+     <br>
+
+      <div class="container my-4">
+    <div class="row text-white text-center">
+      <div class="col-12 col-md-4 p-3 columna1"">
+        <h3>Bosques</h3>
+        <img src="/Imagenes/bbecbd02-a2c0-4dba-bb15-3b85cdc7c207.jpg" class="img" alt="Bosques">
+        <p>Desconectate de las redes y conectate con la naturaleza.</p>
+      </div>
+
+      <div class="col-12 col-md-4 p-3 columna2"">
+        <h3>Rios</h3>
+        <img src="/Imagenes/Río Bailón.jpg" class="img" alt="Rio">
+        <p>Relajate nadando u observando la naturaleza que lleva el agua.</p>
+      </div>
+
+      <div class="col-12 col-md-4 p-3 columna3">
+        <h3>Parques</h3>
+        <img src="/Imagenes/🍃.jpg" class="img" alt="Parques">
+        <p>Disfruta en familia medios de diversion.</p>
+      </div>
+    </div>
+  </div>
     
+  <br>
+
+  <div class="container my-4">
+    <div class="row">
+      <div class="col-12 col-md-8 p-3 text-white" style="background-color: teal;">
+        <h3>Pueblos</h3>
+        <img src="/Imagenes/c0489463-10f6-49f0-b0d8-d6b5fea3ef39.jpg" class="img" style="height: 300px; width: 300px;" alt="">
+        <p>
+          Vive experiencias inolvidables: caminatas, deportes extremos y mucho más.
+        </p>
+      </div>
+      <div class="col-12 col-md-4 p-3 text-white" style="background-color: darkslateblue;">
+        <h3>Animos</h3>
+        <img src="/Imagenes/Tours a Cusco y Machu Piccchu - Picchu Travel.jpg" class="img"  alt="">
+        <p>
+          Vive las mejores experiencias con tus familiares, asi sea en tu misma ciudad.
+        </p>
+      </div>
+    </div>
+  </div>
+
+<br>
+
+ <div class="container">
+    <div class="row">
+      <div class="col-12 bg-secondary text-center text-white p-3">
+        <p class="mb-0">© 2025 Mi Nombre es: <strong>Deiverlyn Leal</strong></p>
+      </div>
+    </div>
+  </div>
 
 <script src="/bootstrap-5.3.8-dist/js/bootstrap.bundle.min.js"></script>    
 </body>
